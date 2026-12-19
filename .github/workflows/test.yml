@@ -1,0 +1,39 @@
+name: Test cask
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: Install from tap
+    runs-on: macos-26
+
+    steps:
+      - name: Checkout tap
+        uses: actions/checkout@v4
+
+      - name: Tap checked-out cask
+        run: brew tap Irfanwani/kopru "$GITHUB_WORKSPACE"
+
+      - name: Audit cask
+        run: brew audit --cask --strict irfanwani/kopru/kopru
+
+      - name: Install cask
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: brew install --cask irfanwani/kopru/kopru
+
+      - name: Verify app
+        run: |
+          test -x "/Applications/Kopru.app/Contents/MacOS/Kopru"
+          codesign --verify --deep --strict "/Applications/Kopru.app"
+          file "/Applications/Kopru.app/Contents/MacOS/Kopru"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "/Applications/Kopru.app/Contents/Info.plist"
+
+      - name: Uninstall
+        run: brew uninstall --cask kopru
