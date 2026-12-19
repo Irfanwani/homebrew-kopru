@@ -18,7 +18,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Tap checked-out cask
-        run: brew tap Irfanwani/kopru "$GITHUB_WORKSPACE"
+        run: |
+          brew tap Irfanwani/kopru "$GITHUB_WORKSPACE"
+          brew trust --tap irfanwani/kopru
 
       - name: Audit cask
         run: brew audit --cask --strict irfanwani/kopru/kopru

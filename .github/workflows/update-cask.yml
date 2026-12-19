@@ -58,6 +58,7 @@ jobs:
           HOMEBREW_NO_AUTO_UPDATE: "1"
         run: |
           brew tap Irfanwani/kopru "$GITHUB_WORKSPACE"
+          brew trust --tap irfanwani/kopru
           brew audit --cask --strict irfanwani/kopru/kopru
           brew install --cask irfanwani/kopru/kopru
           test -x "/Applications/Kopru.app/Contents/MacOS/Kopru"
