@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout tap
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Tap checked-out cask
         run: |
