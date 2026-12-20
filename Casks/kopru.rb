@@ -1,6 +1,6 @@
 cask "kopru" do
-  version "1.1.0"
-  sha256 "723a620ae19934fdcf88c829ecca5a1eda3a2a473a4beec729db7d2d10947fea"
+  version "1.2.0"
+  sha256 "ae741db0cb01b821e3891977b09a04a005b6450a2832008c585c24d6fda282fa"
 
   url "https://github.com/Irfanwani/kopru/releases/download/v#{version}/Kopru-#{version}.dmg"
   name "Köprü"
