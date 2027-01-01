@@ -4,7 +4,7 @@ cask "kopru" do
 
   url "https://github.com/Irfanwani/kopru/releases/download/v#{version}/Kopru-#{version}.dmg"
   name "Köprü"
-  desc "On-device realtime English–Turkish translator for live calls"
+  desc "On-device realtime English–Turkish/Indonesian call translator"
   homepage "https://github.com/Irfanwani/kopru"
 
   livecheck do
@@ -23,7 +23,8 @@ cask "kopru" do
     an update, you may need to allow Microphone access for Köprü again because
     the ad-hoc signature changes with each build.
 
-    The first session downloads the on-device English and Turkish speech and
-    translation models if they are not installed yet.
+    The first session downloads the on-device speech and translation models for
+    English and your partner language (Turkish or Indonesian) if they are not
+    installed yet.
   EOS
 end

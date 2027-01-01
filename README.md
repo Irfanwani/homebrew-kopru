@@ -3,7 +3,7 @@
 [![Test cask](https://github.com/Irfanwani/homebrew-kopru/actions/workflows/test.yml/badge.svg)](https://github.com/Irfanwani/homebrew-kopru/actions/workflows/test.yml)
 [![Update cask](https://github.com/Irfanwani/homebrew-kopru/actions/workflows/update-cask.yml/badge.svg)](https://github.com/Irfanwani/homebrew-kopru/actions/workflows/update-cask.yml)
 
-[Live English ⇄ Türkçe call translator for macOS.](https://github.com/Irfanwani/kopru)
+[Live English ⇄ Türkçe / Bahasa Indonesia call translator for macOS.](https://github.com/Irfanwani/kopru)
 
 ## Install
 
